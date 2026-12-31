@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A New Year letter for Florence</title>
+<meta name="claude:search" content="An animated New Year greeting card for a friend. Tap the wax seal to open an envelope in falling snow, read a letter that writes itself, then open a galaxy made of tiny words that you can spin and that falls into a glowing portrait. Dark night look with pink light, snowflakes and a music box tune.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<main class="scene" id="s1">
+  <button id="env" aria-label="Open the envelope">
+    <i class="back"></i><i class="pocket"></i><i class="folds"></i><i class="flap"></i>
+    <span id="to" class="hand"></span>
+    <svg id="seal" viewBox="-50 -50 100 100"><path fill="#b01556" d="M0-47C17-49 28-39 37-29S49-8 46 8 40 33 27 39 6 49-9 46-33 41-40 27-48 4-45-12-37-34-24-40-11-46 0-47Z"/><circle r="35" fill="#d81f6c"/><circle r="35" fill="none" stroke="#ff77ac" stroke-width="2.5"/><text id="ini" y="13" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#8a0e42"></text><path d="M-26-24Q-8-40 14-33" stroke="#ffb3d0" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/></svg>
+  </button>
+  <p id="tip" class="hand">tap the seal, it's for you</p>
+</main>
+
+<section class="scene off" id="s2">
+  <article id="paper">
+    <svg viewBox="-50 -50 100 100" width="104" style="right:-14px;top:-16px" class="fl"></svg>
+    <svg viewBox="-50 -50 100 100" width="118" style="left:-28px;bottom:-18px" class="fl"></svg>
+    <div id="text"></div>
+    <p id="sign" class="hand"></p>
+  </article>
+  <button id="gift" class="wait">open our galaxy</button>
+</section>
+
+<section class="scene off" id="s3" tabindex="0" aria-label="A galaxy of New Year wishes. Press Enter to reveal the picture.">
+  <canvas id="gal"></canvas>
+  <div id="cap" class="hand" aria-live="polite"><b></b><span></span></div>
+  <p id="hint"></p>
+</section>
+<button id="mute" aria-pressed="false" aria-label="Mute music"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="x" d="M17 10l4 4m0-4-4 4"/></svg></button>
+
+<script src="photo.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
